@@ -1,0 +1,1722 @@
+# GREEN CONNECT
+# ULTIMATE MASTER PROMPT
+## FUTURISTIC ENVIRONMENTAL INTELLIGENCE AND COMMUNITY OPERATING SYSTEM
+
+PROJECT NAME: GREEN CONNECT
+
+TAGLINE: CONNECT LOCALLY. ACT SUSTAINABLY. GROW GLOBALLY.
+
+PROJECT TYPE: Advanced AI-powered environmental sustainability platform.
+
+TARGET: India initially, with worldwide scalability.
+
+PLATFORM: Responsive web application with administrator, organisation, student, volunteer and individual user experiences.
+
+---
+
+# 1. MASTER OBJECTIVE
+
+Build GREEN CONNECT as a complete, advanced, fully functional environmental technology ecosystem.
+
+Green Connect must connect individuals, students, teachers, schools, apartments, residential communities, environmental organisations, recycling centres, recyclers, NGOs, companies and municipal partners.
+
+The platform must transform environmental awareness into measurable real-world action.
+
+It must help people:
+- Discover nearby recycling centres.
+- Understand waste segregation.
+- Organise environmental campaigns.
+- Participate in community activities.
+- Schedule recycling collections.
+- Track sustainability activities.
+- Monitor environmental progress.
+- Connect with verified environmental partners.
+- Discover local green initiatives.
+- Learn sustainable practices through AI.
+
+Do not build a basic informational website.
+
+Build a complete operational application with working authentication, database, APIs, user management, organisation management, dashboards, analytics, notifications, AI assistance, reporting and administration.
+
+Every major feature must have a functional implementation, not just a decorative interface.
+
+---
+
+# 2. BRAND IDENTITY AND DESIGN LANGUAGE
+
+The entire platform must use a distinctive futuristic PLASMA NEON CYBERPUNK design.
+
+Use the uploaded cybernetic command-centre reference image as the primary design inspiration.
+
+## Visual identity
+
+Primary background:
+- Pure black.
+- Deep-space black.
+- Dark charcoal.
+- Dark holographic surfaces.
+
+Primary neon colours:
+- Electric cyan: #00F5FF.
+- Plasma magenta: #FF35D3.
+- Neon violet.
+- Emerald accents for environmental status.
+- White for important readable text.
+
+## Interface characteristics
+
+- Holographic glass panels.
+- Glowing cyan and magenta borders.
+- Futuristic control panels.
+- Neon circular analytics.
+- Digital waveforms.
+- Animated data streams.
+- Cybernetic module cards.
+- Futuristic typography.
+- Interactive radar interfaces.
+- Neon progress indicators.
+- Subtle background grids.
+- Animated network connections.
+- Smooth transitions.
+- Glowing hover effects.
+- Sophisticated dark-mode interface.
+
+Use readable modern typography for normal text and futuristic monospace fonts for system information.
+
+Animations should be smooth, lightweight and performance-friendly.
+
+Do not overcrowd every page with unnecessary effects.
+
+## Design consistency
+
+Maintain the same visual identity throughout:
+- Authentication screens.
+- Admin dashboard.
+- User dashboard.
+- Organisation dashboard.
+- Student dashboard.
+- Volunteer dashboard.
+- Analytics pages.
+- Campaign pages.
+- Recycling pages.
+- AI interfaces.
+
+The administrator and user dashboards must have completely different layouts despite sharing the same visual identity.
+
+---
+
+# 3. COMPLETE WEBSITE ARCHITECTURE
+
+Create the following main sections:
+
+1. Public Homepage.
+2. User Authentication.
+3. Personal Eco Dashboard.
+4. Administrator Command Centre.
+5. Organisation Dashboard.
+6. Student Dashboard.
+7. Volunteer Dashboard.
+8. Smart Recycling Map.
+9. Waste Segregation Learning Centre.
+10. AI Green Assistant.
+11. Smart Waste Identifier.
+12. Environmental Intelligence Centre.
+13. Campaign and Event Management.
+14. Volunteer Management.
+15. Eco Action Tracker.
+16. Eco Rewards and Achievements.
+17. Community Hub.
+18. Global Green Network.
+19. Eco Radar.
+20. Recycling Marketplace.
+21. Repair and Reuse Exchange.
+22. Environmental Issue Reporting.
+23. Air Quality and Weather Monitoring.
+24. Tree Care Registry.
+25. Biodiversity Explorer.
+26. Water Conservation Tracker.
+27. Environmental Analytics.
+28. Green Calendar.
+29. Digital Eco Passport.
+30. Notifications Centre.
+31. Partner Management.
+32. Verification Centre.
+33. Reports and Exports.
+34. Platform Settings.
+35. Help and Support.
+
+All pages must be connected through working navigation.
+
+---
+
+# 4. PUBLIC HOMEPAGE
+
+Create a premium futuristic landing page.
+
+Include:
+
+- Animated Green Connect logo.
+- Main tagline.
+- Futuristic environmental hero section.
+- Interactive environmental globe.
+- Introduction to Green Connect.
+- Platform feature highlights.
+- AI sustainability assistant preview.
+- Recycling centre discovery preview.
+- Community campaign preview.
+- Live environmental statistics sourced from real records.
+- Featured environmental initiatives.
+- Partner organisations.
+- Community achievements.
+- Environmental impact section.
+- Testimonials only when genuine.
+- Registration and login calls to action.
+- Footer with complete navigation.
+
+Hero buttons:
+- EXPLORE GREEN CONNECT.
+- DISCOVER RECYCLING.
+- JOIN COMMUNITY.
+- ACCESS AI ASSISTANT.
+
+The homepage must communicate the platform's purpose immediately.
+
+---
+
+# 5. AUTHENTICATION AND ROLE MANAGEMENT
+
+Integrate Supabase Authentication.
+
+Implement:
+- Email registration.
+- Secure login.
+- Logout.
+- Password recovery.
+- Email verification.
+- Profile creation.
+- Profile editing.
+- Profile photographs.
+- Session management.
+- Optional social login.
+- Role-based access.
+- Secure protected routes.
+
+Create these roles:
+
+1. Super Administrator.
+2. Platform Administrator.
+3. Organisation Administrator.
+4. Teacher.
+5. Student.
+6. Volunteer.
+7. Individual User.
+8. Verified Environmental Partner.
+9. Recycling Partner.
+
+Each role must have different permissions.
+
+Never hardcode administrator credentials.
+
+Implement server-side permission checks and Supabase Row Level Security.
+
+---
+
+# 6. ADMINISTRATOR CYBER COMMAND CENTRE
+
+This is one of the most important parts of the project.
+
+Recreate the visual composition and atmosphere of the supplied cybernetic command-centre reference.
+
+Build a technical, dense, multi-panel interface.
+
+## A. Cybernetic authentication panel
+
+Include:
+- Holographic authentication artwork.
+- Administrator email.
+- Secure password.
+- Password visibility control.
+- Two-factor authentication where configured.
+- Login button.
+- Authentication status.
+- Failed login feedback.
+- Secure session management.
+
+## B. System resonance panel
+
+Display:
+- Platform health.
+- Backend availability.
+- Database connection.
+- API availability.
+- Application status.
+- Service latency where measured.
+- System errors.
+
+Do not invent system health values.
+
+## C. Threat vectors panel
+
+Monitor:
+- Suspicious login activity.
+- Failed authentication attempts.
+- Unusual account activity.
+- Repeated invalid submissions.
+- Potential spam.
+- Security events.
+
+Include appropriate security alerts and audit records.
+
+## D. Neural network matrix
+
+Create interactive administrative modules:
+
+INPUT LAYER:
+- User Activity Feed.
+- Organisation Stream.
+- Recycling Data Feed.
+- Environmental Reports.
+
+PROCESSING LAYER:
+- Verification Engine.
+- Campaign Processor.
+- Participation Processor.
+- Material Classification.
+
+ANALYTICS LAYER:
+- Environmental Intelligence.
+- Participation Analytics.
+- Fraud Detection.
+- Impact Analysis.
+
+EXECUTION LAYER:
+- Command Dispatch.
+- Notification Orchestrator.
+- Campaign Automation.
+- Audit and Logging.
+
+## E. Real-time operational status
+
+Display actual platform events:
+- New user registrations.
+- Campaign registrations.
+- Verification activity.
+- New environmental reports.
+- Collection records.
+- Organisation activity.
+- API errors.
+- Administrative actions.
+
+## F. Command modules
+
+Create interactive command cards for:
+
+01. User Management.
+02. Organisation Management.
+03. Recycling Management.
+04. Campaign Control.
+05. Volunteer Control.
+06. Environmental Analytics.
+07. AI Intelligence.
+08. Verification Centre.
+09. Eco Rewards.
+10. Community Moderation.
+11. Global Green Network.
+12. API Management.
+13. Database Management.
+14. Notifications.
+15. System Settings.
+
+Every ENTER button must open the corresponding functional administrative page.
+
+## G. Data ingest centre
+
+Include:
+- File upload.
+- CSV import.
+- Environmental data import.
+- Organisation document uploads.
+- Campaign evidence uploads.
+- Data validation.
+- Import history.
+- Error reporting.
+
+## H. Live transmission panel
+
+Show real application events and authorised system logs.
+
+Include timestamps, event categories and status indicators.
+
+---
+
+# 7. PERSONAL USER DASHBOARD
+
+Create an entirely different dashboard from the administrator interface.
+
+It must be a personal sustainability control centre.
+
+Keep the cyberpunk design but make it spacious, interactive and easy to understand.
+
+## Navigation
+
+1. My Eco Home.
+2. Recycling Map.
+3. Waste Segregation.
+4. Green Campaigns.
+5. Volunteer Centre.
+6. Eco Action Tracker.
+7. Eco Passport.
+8. Achievements.
+9. Community Hub.
+10. AI Green Assistant.
+11. Eco Radar.
+12. Green Calendar.
+13. My Profile.
+14. Settings.
+
+## Dashboard panels
+
+PERSONAL ECO STATUS:
+- User level.
+- Eco-points.
+- Verified activities.
+- Completed campaigns.
+- Participation milestones.
+
+PERSONAL IMPACT:
+- Material quantities recorded.
+- Recycling history.
+- Volunteer hours.
+- Verified environmental contributions.
+
+NEARBY GREEN INITIATIVES:
+- Nearby recycling centres.
+- Community clean-ups.
+- Tree-care activities.
+- Repair events.
+- Environmental organisations.
+
+ACTIVE CAMPAIGNS:
+- Campaign details.
+- Event date.
+- Location.
+- Organiser.
+- Registration status.
+
+ACHIEVEMENTS:
+- Neon badges.
+- Milestones.
+- Participation certificates.
+- Progress indicators.
+
+AI ASSISTANT:
+- Interactive AI conversation.
+- Recycling questions.
+- Sustainability suggestions.
+- Campaign recommendations.
+
+ACTIVITY TIMELINE:
+- Recent activity.
+- Verification updates.
+- Completed challenges.
+- Event participation.
+
+COMMUNITY LEADERBOARD:
+- Individual participation.
+- School participation.
+- Community achievements.
+
+---
+
+# 8. ORGANISATION DASHBOARD
+
+Create dedicated dashboards for schools, colleges, apartments, NGOs, companies and residential associations.
+
+Features:
+- Organisation registration.
+- Organisation verification.
+- Member management.
+- Member invitations.
+- Role assignment.
+- Campaign creation.
+- Recycling drive management.
+- Volunteer coordination.
+- Organisation activity logs.
+- Participation statistics.
+- Material collection records.
+- Monthly reports.
+- Annual reports.
+- Organisation achievements.
+- Team challenges.
+- Organisation leaderboards.
+
+Provide organisation-specific access permissions.
+
+---
+
+# 9. STUDENT AND SCHOOL GREEN CLUB DASHBOARD
+
+Create an educational sustainability environment.
+
+Features:
+- Student profiles.
+- Teacher management.
+- Green Club registration.
+- School environmental challenges.
+- Recycling competitions.
+- Eco quizzes.
+- Learning modules.
+- Tree-care activities.
+- Student volunteer records.
+- Team achievements.
+- Certificates.
+- School participation analytics.
+
+Teachers should be able to manage approved activities and monitor participation.
+
+Students should only access information permitted by their school and role.
+
+---
+
+# 10. VOLUNTEER CENTRE
+
+Build a complete volunteer management system.
+
+Features:
+- Volunteer registration.
+- Available opportunities.
+- Campaign discovery.
+- Volunteer applications.
+- Registration management.
+- Attendance tracking.
+- Participation history.
+- Volunteer certificates.
+- Volunteer hours.
+- Organiser verification.
+- Volunteer achievements.
+- Event reminders.
+
+Allow organisers to manage attendance and volunteer records.
+
+---
+
+# 11. SMART RECYCLING MAP
+
+Integrate Google Maps Platform.
+
+Create a full-screen interactive recycling map.
+
+Display:
+- Plastic recycling facilities.
+- Paper collection points.
+- Glass recycling facilities.
+- Metal recycling centres.
+- Electronic waste collection points.
+- Textile collection points.
+- Organic waste facilities.
+- Repair centres.
+- Reuse centres.
+- Community collection drives.
+
+Features:
+- Current location with user permission.
+- Location search.
+- Distance-based search.
+- Material filters.
+- Category filters.
+- Facility details.
+- Accepted material lists.
+- Opening hours.
+- Contact details.
+- Navigation links.
+- Facility submission.
+- Verification status.
+
+Never invent recycling facilities or accepted materials.
+
+Provide administrators with facility verification tools.
+
+---
+
+# 12. WASTE SEGREGATION LEARNING CENTRE
+
+Create an educational knowledge base.
+
+Categories:
+- Wet waste.
+- Dry waste.
+- Plastic.
+- Paper.
+- Glass.
+- Metal.
+- Electronic waste.
+- Hazardous household waste.
+- Organic waste.
+- Reusable materials.
+
+Each category must include:
+- Explanation.
+- Common examples.
+- Correct separation method.
+- Preparation instructions.
+- Storage guidance.
+- Recycling process.
+- Common mistakes.
+- Local disposal guidance.
+
+Add:
+- Interactive quizzes.
+- Learning progress.
+- Educational illustrations.
+- Recycling knowledge challenges.
+- AI-generated explanations reviewed against reliable guidance.
+
+---
+
+# 13. AI GREEN ASSISTANT
+
+Integrate Google Gemini API.
+
+Create an advanced AI sustainability assistant.
+
+Capabilities:
+- Answer recycling questions.
+- Explain waste segregation.
+- Recommend environmental activities.
+- Explain sustainability concepts.
+- Help users plan community campaigns.
+- Suggest repair and reuse options.
+- Explain environmental reports.
+- Help organisations prepare campaign descriptions.
+- Provide location-aware recycling guidance when verified data is available.
+
+Create a futuristic conversational interface with:
+- Chat history.
+- Message input.
+- Suggested questions.
+- Loading indicators.
+- Error handling.
+- Clear conversation controls.
+
+Do not let the AI invent local recycling rules or claim unverified environmental facts.
+
+---
+
+# 14. SMART WASTE IDENTIFIER
+
+Create an AI-powered image-based waste identification system.
+
+Users can upload or capture a photograph.
+
+The system should:
+- Analyse the submitted image.
+- Identify likely material categories.
+- Suggest appropriate segregation.
+- Explain preparation steps.
+- Provide recycling guidance.
+- Identify uncertainty.
+- Suggest where to check local acceptance rules.
+
+Support:
+- Plastic.
+- Paper.
+- Glass.
+- Metal.
+- Organic materials.
+- Textiles.
+- Electronic waste.
+- Mixed materials.
+
+Do not treat AI identification as guaranteed or automatically approve material collection claims.
+
+---
+
+# 15. ECO ACTION TRACKER
+
+Create a personal and community sustainability activity tracker.
+
+Allow users to record:
+- Recycling.
+- Reuse.
+- Repair.
+- Tree planting.
+- Tree maintenance.
+- Water conservation.
+- Clean-up participation.
+- Environmental awareness activities.
+- Community volunteering.
+
+Each record must include:
+- Activity type.
+- Date.
+- Description.
+- Quantity where relevant.
+- Material category.
+- Supporting evidence.
+- Verification status.
+- Organisation or campaign association.
+
+Create activity history, statistics and progress charts.
+
+---
+
+# 16. ECO REWARDS AND GAMIFICATION
+
+Build a responsible participation-based reward system.
+
+Include:
+- Eco-points.
+- Achievement badges.
+- Participation milestones.
+- Green streaks.
+- Weekly challenges.
+- Monthly challenges.
+- Community leaderboards.
+- School leaderboards.
+- Organisation rankings.
+- Digital certificates.
+- Eco Passport.
+
+Award points based on verified participation.
+
+Prevent:
+- Duplicate activity submissions.
+- Fake evidence.
+- Repeated point claims.
+- Manipulated rankings.
+
+Do not reward unnecessary consumption.
+
+Optional digital collectible certificates can be included without requiring cryptocurrency or NFTs.
+
+---
+
+# 17. ECO PASSPORT
+
+Create a digital sustainability identity for each user.
+
+Include:
+- Personal profile.
+- Verified activity history.
+- Campaign participation.
+- Volunteer records.
+- Achievement badges.
+- Certificates.
+- Eco-points.
+- Organisation membership.
+- Activity milestones.
+
+Allow users to download or share an appropriate public achievement summary without exposing private information.
+
+---
+
+# 18. SMART RECYCLING SCHEDULER
+
+Create a collection scheduling system.
+
+Features:
+- Collection date selection.
+- Material selection.
+- Quantity estimate.
+- Collection location.
+- Collection partner.
+- Request status.
+- Schedule confirmation.
+- Rescheduling.
+- Cancellation.
+- Collection history.
+- Partner assignment.
+
+Allow participating collection partners to update the collection status.
+
+Support notifications and reminders.
+
+---
+
+# 19. WASTE PICKUP REQUESTS
+
+Users should be able to request collection for eligible recyclable materials.
+
+Include:
+- Pickup request form.
+- Material categories.
+- Approximate quantity.
+- Location.
+- Preferred schedule.
+- Collection partner.
+- Request tracking.
+- Partner confirmation.
+- Collection completion.
+- Quantity verification.
+
+Do not show a request as completed until an authorised partner confirms it.
+
+---
+
+# 20. LIVE BIN STATUS
+
+Build a smart bin monitoring module.
+
+Display:
+- Bin location.
+- Bin category.
+- Reported capacity.
+- Last updated time.
+- Collection status.
+- Maintenance status.
+
+Support:
+- Manual authorised updates.
+- IoT integration readiness.
+- Sensor integration architecture.
+- Collection alerts.
+- Bin status history.
+
+Do not fabricate live sensor readings.
+
+---
+
+# 21. RECYCLING MARKETPLACE
+
+Build a platform connecting verified recyclers, reuse organisations and material suppliers.
+
+Features:
+- Partner profiles.
+- Material categories.
+- Material availability.
+- Material acceptance.
+- Organisation contact.
+- Enquiry submission.
+- Listing moderation.
+- Partner verification.
+
+Only show commercial transaction functionality if appropriate permissions and compliance requirements are implemented.
+
+---
+
+# 22. REPAIR AND REUSE EXCHANGE
+
+Create a community repair and reuse directory.
+
+Features:
+- Repair service listings.
+- Donation opportunities.
+- Reusable material listings.
+- Repair workshops.
+- Community exchange initiatives.
+- Reuse guides.
+- Partner information.
+- Listing moderation.
+
+Prioritise reuse and responsible resource management.
+
+---
+
+# 23. COMMUNITY HUB
+
+Build a community engagement platform.
+
+Features:
+- Community posts.
+- Environmental tips.
+- Campaign announcements.
+- Achievement posts.
+- Discussion threads.
+- Comments.
+- Likes.
+- Community groups.
+- Local environmental clubs.
+- Partner announcements.
+- Reporting and moderation.
+
+Implement appropriate content safety and privacy controls.
+
+---
+
+# 24. GLOBAL GREEN NETWORK
+
+Create an interactive futuristic holographic globe.
+
+Visualise:
+- Participating communities.
+- Environmental organisations.
+- Campaigns.
+- Recycling facilities.
+- Green clubs.
+- Environmental projects.
+- Verified collection partners.
+
+Features:
+- Geographic exploration.
+- Country filters.
+- Regional filters.
+- Organisation details.
+- Campaign discovery.
+- Community participation statistics.
+
+Use verified location data.
+
+The globe must be interactive, not a static background image.
+
+---
+
+# 25. ECO RADAR
+
+Create an advanced location-based discovery interface.
+
+Display:
+- Nearby recycling centres.
+- Active campaigns.
+- Collection points.
+- Environmental organisations.
+- Repair and reuse centres.
+- Environmental issue reports.
+
+Features:
+- Interactive radar visualisation.
+- Location filters.
+- Category filters.
+- Distance-based discovery.
+- Search.
+- Map integration.
+- Result details.
+
+Use actual location and directory data.
+
+---
+
+# 26. NEURAL ECO NETWORK
+
+Create a futuristic visual network connecting:
+
+- Users.
+- Volunteers.
+- Schools.
+- Organisations.
+- Campaigns.
+- Recycling partners.
+- Environmental projects.
+- Collection centres.
+
+Show relationships between participating entities through animated network lines.
+
+Allow users to explore nodes and view permitted information.
+
+---
+
+# 27. ENVIRONMENTAL ISSUE REPORTING
+
+Allow users to report local environmental problems.
+
+Categories:
+- Overflowing waste bins.
+- Littering.
+- Illegal dumping.
+- Unmanaged waste.
+- Water pollution.
+- Blocked drainage.
+- Public cleanliness concerns.
+- Damaged collection facilities.
+
+Reports should contain:
+- Description.
+- Location.
+- Photograph.
+- Date.
+- Category.
+- Submission status.
+
+Provide statuses:
+- Submitted.
+- Under review.
+- Verified.
+- Assigned.
+- In progress.
+- Resolved.
+- Rejected.
+
+Create administrator review and moderation tools.
+
+Never automatically present unverified reports as confirmed incidents.
+
+---
+
+# 28. POLLUTION HOTSPOT MAP
+
+Create a geographic environmental issue visualisation system.
+
+Display reported and verified environmental issues.
+
+Features:
+- Map markers.
+- Issue categories.
+- Reporting dates.
+- Status filters.
+- Regional trends.
+- Historical views.
+
+Clearly distinguish submitted, verified and resolved reports.
+
+---
+
+# 29. AIR QUALITY MONITOR
+
+Create an air-quality information dashboard.
+
+Include:
+- Current AQI where available.
+- Pollutant information.
+- Historical trends.
+- Location-based readings.
+- Source information.
+- Last updated timestamp.
+- Health guidance from reliable sources.
+
+Use an appropriate supported AQI provider.
+
+Clearly distinguish measured data from estimates.
+
+---
+
+# 30. WEATHER INTELLIGENCE
+
+Integrate OpenWeather or another suitable weather provider.
+
+Display:
+- Current weather.
+- Temperature.
+- Rainfall forecast.
+- Weather conditions.
+- Wind information.
+- Forecast.
+
+Connect weather information with outdoor campaign planning.
+
+Provide weather alerts where supported.
+
+---
+
+# 31. WATER CONSERVATION TRACKER
+
+Create a water-saving initiative management system.
+
+Features:
+- Water conservation campaigns.
+- Water-saving activity records.
+- Rainwater harvesting initiatives.
+- Community awareness drives.
+- Organisation participation.
+- Historical activity tracking.
+
+Only report measured savings where evidence and calculation methods are available.
+
+---
+
+# 32. TREE CARE REGISTRY
+
+Create a tree planting and maintenance management module.
+
+Features:
+- Tree registration.
+- Species information.
+- Planting date.
+- Location.
+- Responsible organisation.
+- Maintenance records.
+- Watering records.
+- Survival checks.
+- Supporting photographs.
+- Tree-care reminders.
+
+Distinguish planted trees from confirmed surviving trees.
+
+---
+
+# 33. BIODIVERSITY EXPLORER
+
+Create an educational biodiversity platform.
+
+Features:
+- Local plant information.
+- Bird information.
+- Biodiversity learning resources.
+- Environmental awareness.
+- Community observation submissions.
+- Educational species profiles.
+- Nature campaigns.
+
+Allow submissions to be reviewed before publication.
+
+Protect sensitive wildlife locations.
+
+---
+
+# 34. GREEN CALENDAR
+
+Create a complete environmental calendar.
+
+Include:
+- World Environment Day.
+- Earth Day.
+- World Water Day.
+- International Day of Forests.
+- World Cleanup Day.
+- Local environmental events.
+- School campaigns.
+- Community campaigns.
+- Organisation activities.
+
+Allow users to:
+- Browse events.
+- Register.
+- Set reminders.
+- View upcoming activities.
+
+---
+
+# 35. ENVIRONMENTAL ANALYTICS CENTRE
+
+Create an advanced analytics system.
+
+Display:
+- Total materials collected.
+- Plastic collected.
+- Paper collected.
+- Metal collected.
+- Glass collected.
+- Electronic waste collected.
+- Number of campaigns.
+- Number of participants.
+- Volunteer participation.
+- Organisation participation.
+- Collection trends.
+- Monthly progress.
+- Annual progress.
+- Regional progress.
+
+Use:
+- Interactive line charts.
+- Bar charts.
+- Pie charts.
+- Progress rings.
+- Geographic visualisations.
+- Historical comparisons.
+
+Include filters:
+- Date range.
+- Material.
+- Organisation.
+- Campaign.
+- Location.
+
+All statistics must come from actual database records.
+
+Distinguish verified, unverified and estimated data.
+
+Do not invent carbon reduction or environmental savings figures.
+
+---
+
+# 36. ORGANISATION IMPACT REPORTING
+
+Generate:
+- Monthly sustainability reports.
+- Annual environmental reports.
+- Recycling collection reports.
+- Campaign participation reports.
+- Volunteer reports.
+- Material-wise reports.
+- Organisation progress reports.
+
+Support PDF and CSV exports.
+
+Include data sources and verification status.
+
+---
+
+# 37. NOTIFICATION CENTRE
+
+Create a central notification system.
+
+Include:
+- Registration confirmation.
+- Campaign reminders.
+- Collection updates.
+- Volunteer updates.
+- Activity verification.
+- Reward notifications.
+- Achievement announcements.
+- Organisation messages.
+- Important platform announcements.
+
+Integrate Firebase Cloud Messaging where supported.
+
+Include:
+- In-app notifications.
+- Push notification preferences.
+- Read/unread status.
+- Notification history.
+
+---
+
+# 38. PARTNER MANAGEMENT
+
+Create a verified environmental partner network.
+
+Include:
+- Partner registration.
+- Organisation details.
+- Contact information.
+- Service categories.
+- Operating areas.
+- Accepted materials.
+- Supporting documents.
+- Verification status.
+- Partner activity history.
+
+Administrator functions:
+- Approve partners.
+- Reject applications.
+- Request additional documents.
+- Suspend accounts.
+- Review partner performance.
+
+---
+
+# 39. VERIFICATION CENTRE
+
+Create an advanced evidence review system.
+
+Review:
+- Recycling collection quantities.
+- Campaign completion.
+- Volunteer attendance.
+- Environmental activities.
+- Tree maintenance.
+- Partner documents.
+- Recycling facility submissions.
+
+Include:
+- Submitted evidence.
+- Reviewer identity.
+- Review status.
+- Notes.
+- Approval or rejection.
+- Audit history.
+
+All verified impact metrics must be based on authorised records.
+
+---
+
+# 40. ADMINISTRATOR ADVANCED INTELLIGENCE
+
+Add these advanced command-centre tools:
+
+1. AI Administrative Assistant.
+2. Global Activity Monitor.
+3. Environmental Intelligence Engine.
+4. Geographic Intelligence.
+5. Verification Centre.
+6. Duplicate Submission Detection.
+7. Suspicious Activity Monitoring.
+8. Organisation Management.
+9. Partner Management.
+10. Campaign Automation.
+11. Notification Control.
+12. API Control Centre.
+13. Database Monitoring.
+14. Audit and Logging.
+15. Content Moderation.
+16. Data Import Centre.
+17. Data Export Centre.
+18. Feature Management.
+19. Platform Configuration.
+20. Environmental Data Quality Monitor.
+
+Create an administrator search interface to locate users, organisations, campaigns, reports and facilities.
+
+---
+
+# 41. AI ECO PREDICTION ENGINE
+
+Build an analytics-based prediction module.
+
+Use historical platform data to analyse:
+- Campaign participation trends.
+- Volunteer requirements.
+- Material collection trends.
+- Organisation engagement.
+- Campaign registration patterns.
+
+Provide forecasts with clear assumptions and confidence limitations.
+
+Do not represent predictions as confirmed future results.
+
+---
+
+# 42. SMART CAMPAIGN BUILDER
+
+Create a campaign creation wizard for authorised organisers.
+
+Fields:
+- Campaign title.
+- Category.
+- Description.
+- Cover image.
+- Location.
+- Start date.
+- End date.
+- Volunteer capacity.
+- Organiser.
+- Required materials.
+- Activity objectives.
+- Supporting information.
+
+AI can assist with campaign descriptions and planning.
+
+Include registration, attendance, results and reporting.
+
+---
+
+# 43. AI COMMAND ASSISTANT FOR ADMINISTRATORS
+
+Create an administrator-only AI assistant.
+
+Allow administrators to ask questions about authorised platform information.
+
+Examples:
+- How many campaigns are active?
+- Which organisations have pending verification?
+- Show recent recycling activity.
+- Summarise monthly participation.
+- Which campaigns need more volunteers?
+- Generate an organisation activity report.
+
+Use secure server-side data access.
+
+The AI must not bypass administrator permissions.
+
+---
+
+# 44. ADVANCED SEARCH
+
+Create a global search system.
+
+Search across:
+- Recycling centres.
+- Campaigns.
+- Organisations.
+- Users where authorised.
+- Environmental resources.
+- Community posts.
+- Partners.
+- Events.
+- Reports where authorised.
+
+Include category filters and relevant search suggestions.
+
+---
+
+# 45. SUPPORT CENTRE
+
+Create:
+- Frequently asked questions.
+- Contact form.
+- Support tickets.
+- Issue categories.
+- Ticket tracking.
+- Help articles.
+- Platform usage guides.
+- Recycling guidance.
+
+Provide clear feedback and ticket statuses.
+
+---
+
+# 46. DATABASE ARCHITECTURE
+
+Use Supabase as the primary database and authentication provider.
+
+Create suitable tables, relationships, indexes and migrations.
+
+Required tables:
+
+1. profiles
+2. organisations
+3. organisation_members
+4. recycling_centres
+5. accepted_materials
+6. campaigns
+7. campaign_registrations
+8. volunteer_records
+9. eco_actions
+10. eco_points
+11. badges
+12. user_badges
+13. impact_records
+14. community_posts
+15. community_comments
+16. notifications
+17. verification_records
+18. reports
+19. admin_activity_logs
+20. partner_profiles
+21. pickup_requests
+22. collection_schedules
+23. material_listings
+24. repair_listings
+25. environmental_reports
+26. air_quality_records
+27. weather_records
+28. tree_registry
+29. tree_maintenance
+30. biodiversity_records
+31. water_conservation_records
+32. eco_goals
+33. eco_challenges
+34. challenge_participation
+35. certificates
+36. facility_reviews
+37. support_tickets
+38. support_messages
+39. audit_logs
+40. system_settings
+41. user_preferences
+42. uploaded_evidence
+43. environmental_events
+44. organisation_reports
+45. api_monitoring_logs
+
+Create additional supporting tables when required.
+
+Implement:
+- Primary keys.
+- Foreign keys.
+- Timestamps.
+- Database indexes.
+- Data validation.
+- Appropriate constraints.
+- Row Level Security.
+- Secure database functions.
+- Role-based permissions.
+
+Do not expose sensitive data to unauthorised users.
+
+---
+
+# 47. API INTEGRATIONS
+
+Prepare and implement the following integrations:
+
+SUPABASE:
+- Authentication.
+- Database.
+- Realtime.
+- Storage.
+- Secure backend functions.
+
+GOOGLE MAPS:
+- Maps JavaScript API.
+- Places API.
+- Geocoding.
+- Location services.
+
+GOOGLE GEMINI:
+- AI Green Assistant.
+- Waste identification.
+- Environmental guidance.
+- Administrative assistance.
+
+OPENWEATHER:
+- Weather conditions.
+- Forecasts.
+- Outdoor campaign support.
+
+FIREBASE:
+- Push notifications.
+- Messaging.
+
+CLOUDINARY:
+- Optional image management.
+
+EMAIL SERVICE:
+- Registration confirmations.
+- Campaign reminders.
+- Organisation notifications.
+
+AIR QUALITY PROVIDER:
+- AQI and pollutant information.
+
+STORAGE:
+- Prepare integration with iDrive e2-compatible S3 storage.
+- Support Supabase Storage as an alternative.
+
+All API integrations must include error handling, loading states, configuration instructions and secure credential handling.
+
+Never expose secret keys in frontend code.
+
+Use environment variables and server-side API routes where required.
+
+Create an .env.example file.
+
+---
+
+# 48. STORAGE ARCHITECTURE
+
+Prepare storage for:
+- User profile images.
+- Campaign photographs.
+- Recycling evidence.
+- Organisation documents.
+- Volunteer certificates.
+- Environmental reports.
+- Tree photographs.
+- Support attachments.
+
+Support iDrive e2 or another S3-compatible object storage service.
+
+Use appropriate file size limits, file type validation and access controls.
+
+Use signed URLs for private files.
+
+---
+
+# 49. SECURITY AND PRIVACY
+
+Implement:
+- Supabase Row Level Security.
+- Role-based access control.
+- Secure authentication.
+- Server-side validation.
+- API key protection.
+- File upload validation.
+- Rate limiting.
+- Duplicate submission protection.
+- Audit logs.
+- Secure session handling.
+- Privacy controls.
+- Data access restrictions.
+- Error monitoring.
+
+Use consent-based location access.
+
+Protect student accounts and personal information.
+
+Do not expose private organisation, volunteer or user information.
+
+---
+
+# 50. RESPONSIVE DESIGN
+
+Support:
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Desktop should have the complete cybernetic multi-panel experience.
+
+Mobile should use an optimised layout with collapsible navigation and responsive panels.
+
+Do not simply shrink the desktop dashboard.
+
+Maintain readability and usability.
+
+---
+
+# 51. PERFORMANCE
+
+Implement:
+- Lazy loading.
+- Image optimisation.
+- Efficient database queries.
+- Pagination.
+- Caching where appropriate.
+- Optimised API calls.
+- Component reuse.
+- Responsive images.
+- Error boundaries.
+- Efficient real-time subscriptions.
+
+Keep animations lightweight.
+
+---
+
+# 52. DEPLOYMENT AND PROJECT STRUCTURE
+
+Prepare the complete project for GitHub and Vercel.
+
+Use:
+- React.
+- TypeScript.
+- Modern component architecture.
+- Supabase.
+- Secure API routes.
+- Reusable UI components.
+- Proper routing.
+- Environment configuration.
+
+Include:
+- Complete source code.
+- All required pages.
+- All reusable components.
+- SQL migrations.
+- Database setup instructions.
+- API configuration instructions.
+- Environment variable template.
+- README.
+- Installation guide.
+- Deployment guide.
+- Error troubleshooting instructions.
+
+Support Vercel deployment.
+
+---
+
+# 53. TESTING AND QUALITY CONTROL
+
+Test:
+
+- Registration.
+- Login.
+- Logout.
+- Password reset.
+- Role permissions.
+- Database operations.
+- Campaign creation.
+- Campaign registration.
+- Volunteer registration.
+- Recycling submissions.
+- Collection scheduling.
+- Verification workflows.
+- Image uploads.
+- AI integration.
+- Maps integration.
+- Notification system.
+- Reports.
+- Charts.
+- Admin actions.
+- Responsive layouts.
+
+Check for:
+- Missing imports.
+- Broken routes.
+- Invalid API calls.
+- Build failures.
+- Database errors.
+- Broken buttons.
+- Permission issues.
+- Mobile layout problems.
+
+Do not leave non-functional buttons.
+
+Do not present fake API connections as working integrations.
+
+Where credentials are unavailable, create a proper configuration state with clear setup instructions.
+
+---
+
+# 54. DEVELOPMENT EXECUTION STRATEGY
+
+Build the complete project in coordinated stages without discarding previously completed work.
+
+STAGE 1:
+- Project foundation.
+- Design system.
+- Homepage.
+- Authentication.
+- Database architecture.
+- Role management.
+
+STAGE 2:
+- Admin Command Centre.
+- Personal User Dashboard.
+- Organisation Dashboard.
+- Student Dashboard.
+- Volunteer Dashboard.
+
+STAGE 3:
+- Recycling Map.
+- Segregation Centre.
+- Campaigns.
+- Volunteer Centre.
+- Eco Tracker.
+- Eco Rewards.
+
+STAGE 4:
+- AI Green Assistant.
+- Smart Waste Identifier.
+- Eco Radar.
+- Global Green Network.
+- Neural Eco Network.
+
+STAGE 5:
+- Environmental monitoring.
+- Tree registry.
+- Water conservation.
+- Biodiversity.
+- Issue reporting.
+- Smart collection.
+
+STAGE 6:
+- Advanced analytics.
+- Verification.
+- Marketplace.
+- Reports.
+- Notifications.
+- Administrative intelligence.
+
+STAGE 7:
+- Testing.
+- Security review.
+- Performance optimisation.
+- Deployment preparation.
+
+Do not stop after producing a homepage or initial prototype.
+
+Complete the functional implementation of each stage and preserve the working features of previous stages.
+
+---
+
+# 55. FINAL PRODUCT REQUIREMENTS
+
+The final GREEN CONNECT platform must:
+
+1. Have a premium futuristic cyberpunk visual identity.
+2. Closely follow the supplied cybernetic command-centre design inspiration.
+3. Have a dedicated administrator command centre.
+4. Have a completely different personal user dashboard.
+5. Have organisation, student and volunteer dashboards.
+6. Include all specified environmental modules.
+7. Have working authentication.
+8. Use a real database.
+9. Have real API integrations when configured.
+10. Have secure permissions.
+11. Have functioning forms and buttons.
+12. Have actual data-driven analytics.
+13. Support image and document uploads.
+14. Support environmental verification.
+15. Support notifications.
+16. Be mobile responsive.
+17. Be ready for GitHub and Vercel deployment.
+18. Include setup and troubleshooting documentation.
+
+Do not replace functional features with static mockups.
+
+Do not use fake live statistics.
+
+Do not invent recycling centres, partners or environmental achievements.
+
+Do not claim an activity has been verified unless an authorised verification process has confirmed it.
+
+Do not compromise the security of user or administrator accounts.
+
+FINAL VISION:
+
+GREEN CONNECT must become a next-generation Environmental Intelligence and Community Operating System.
+
+It should connect people, technology, recycling, environmental awareness, community participation and measurable impact through one powerful platform.
+
+The finished product must feel like a sophisticated futuristic technology ecosystem rather than a conventional environmental website.
+
+BUILD THE COMPLETE GREEN CONNECT PLATFORM.

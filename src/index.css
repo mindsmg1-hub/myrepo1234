@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #030508;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.cyber-grid-bg {
+  background-color: #030508;
+  background-image:
+    linear-gradient(to right, rgba(0, 245, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 245, 255, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.holo-panel {
+  background: linear-gradient(155deg, rgba(11, 17, 28, 0.88), rgba(5, 8, 15, 0.94));
+  border: 1px solid rgba(0, 245, 255, 0.22);
+  box-shadow: 0 0 24px rgba(0, 245, 255, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+}
+
+.holo-panel-magenta {
+  background: linear-gradient(155deg, rgba(18, 10, 26, 0.88), rgba(7, 5, 14, 0.94));
+  border: 1px solid rgba(255, 53, 211, 0.26);
+  box-shadow: 0 0 24px rgba(255, 53, 211, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+}
+
+.holo-panel:hover {
+  border-color: rgba(0, 245, 255, 0.42);
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 14px rgba(0, 245, 255, 0.45);
+}
+
+.neon-text-magenta {
+  text-shadow: 0 0 14px rgba(255, 53, 211, 0.45);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-radar-sweep {
+  animation: radar-sweep 5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-radar-sweep {
+    animation: none;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #05080e;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 245, 255, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 245, 255, 0.45);
+}

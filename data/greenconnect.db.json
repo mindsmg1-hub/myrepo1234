@@ -1,0 +1,347 @@
+{
+  "users": [],
+  "organisations": [
+    {
+      "id": "org_indiranagar_rwa",
+      "name": "Indiranagar Zero-Waste Collective",
+      "orgType": "rwa",
+      "city": "Bengaluru",
+      "region": "Karnataka, India",
+      "country": "India",
+      "lat": 12.9784,
+      "lng": 77.6408,
+      "verificationStatus": "pending",
+      "contactEmail": "collective@example.org",
+      "description": "Residential apartment & neighbourhood segregation and dry-waste coordination hub.",
+      "memberCount": 1,
+      "totalKgCollected": 0,
+      "createdBy": "system_seed",
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    },
+    {
+      "id": "org_greenwood_school",
+      "name": "Greenwood Eco-Scholars Club",
+      "orgType": "school",
+      "city": "Mumbai",
+      "region": "Maharashtra, India",
+      "country": "India",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "verificationStatus": "pending",
+      "contactEmail": "ecoclub@example.edu",
+      "description": "Student-led campus waste auditing, native tree care, and e-waste collection programme.",
+      "memberCount": 1,
+      "totalKgCollected": 0,
+      "createdBy": "system_seed",
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    }
+  ],
+  "organisationInvites": [],
+  "partnerProfiles": [],
+  "recyclingCentres": [
+    {
+      "id": "rc_blr_ewaste",
+      "name": "Bengaluru Urban Material Recovery Point (Reference Entry)",
+      "category": "e-waste",
+      "address": "100 Feet Road Sector, Indiranagar",
+      "city": "Bengaluru",
+      "region": "Karnataka, India",
+      "country": "India",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "acceptedMaterials": [
+        "E-Waste",
+        "Dry Plastic",
+        "Paper",
+        "Metal"
+      ],
+      "openingHours": "Mon-Sat 09:00 - 18:00 (Verify locally)",
+      "contactPhone": "Pending partner onboarding",
+      "contactEmail": "partner-onboarding@greenconnect.local",
+      "verificationStatus": "pending",
+      "submittedBy": "system_seed",
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    },
+    {
+      "id": "rc_mum_plastic",
+      "name": "Mumbai Coastal Plastic & Glass Drop Hub (Reference Entry)",
+      "category": "plastic",
+      "address": "Bandra Reclamation Precinct",
+      "city": "Mumbai",
+      "region": "Maharashtra, India",
+      "country": "India",
+      "lat": 19.0544,
+      "lng": 72.8402,
+      "acceptedMaterials": [
+        "HDPE/PET Plastic",
+        "Glass Bottles",
+        "Paper"
+      ],
+      "openingHours": "Tue-Sun 08:30 - 17:30 (Verify locally)",
+      "contactPhone": "Pending partner onboarding",
+      "contactEmail": "partner-onboarding@greenconnect.local",
+      "verificationStatus": "pending",
+      "submittedBy": "system_seed",
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    },
+    {
+      "id": "rc_del_repair",
+      "name": "Delhi NCR Community Repair & Reuse Commons (Reference Entry)",
+      "category": "repair",
+      "address": "Lodhi Institutional Area",
+      "city": "New Delhi",
+      "region": "Delhi NCR, India",
+      "country": "India",
+      "lat": 28.5918,
+      "lng": 77.2273,
+      "acceptedMaterials": [
+        "Small Appliances",
+        "Textiles",
+        "Bicycles",
+        "Paper"
+      ],
+      "openingHours": "Sat-Sun 10:00 - 16:00 (Verify locally)",
+      "contactPhone": "Pending partner onboarding",
+      "contactEmail": "partner-onboarding@greenconnect.local",
+      "verificationStatus": "pending",
+      "submittedBy": "system_seed",
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    }
+  ],
+  "facilityReviews": [],
+  "campaigns": [
+    {
+      "id": "camp_wet_dry_drive",
+      "title": "Neighbourhood Dry-Waste & E-Waste Recovery Drive",
+      "category": "recycling_drive",
+      "description": "Community-led segregated dry plastic, cardboard, and obsolete electronics collection with weighing and verification.",
+      "location": "Central Community Park, Bengaluru",
+      "city": "Bengaluru",
+      "lat": 12.975,
+      "lng": 77.605,
+      "startDate": "2027-01-03T05:29:50.455Z",
+      "endDate": "2027-01-03T09:29:50.455Z",
+      "volunteerCapacity": 40,
+      "organiserId": "system_seed",
+      "organiserName": "Green Connect Community Seed",
+      "organisationId": "org_indiranagar_rwa",
+      "requiredMaterials": [
+        "PET Bottles",
+        "Cardboard",
+        "Small E-Waste",
+        "Gloves"
+      ],
+      "objectives": "Collect and weigh clean segregated recyclables for partner pickup.",
+      "status": "active",
+      "registeredUserIds": [],
+      "checkedInUserIds": [],
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    },
+    {
+      "id": "camp_sapling_care",
+      "title": "Urban Native Canopy Watering & Mulching Shift",
+      "category": "tree_planting",
+      "description": "Routine survival inspection, soil mulching, and watering for native urban saplings.",
+      "location": "Mithi Greenway Buffer, Mumbai",
+      "city": "Mumbai",
+      "lat": 19.08,
+      "lng": 72.88,
+      "startDate": "2027-01-07T05:29:50.455Z",
+      "endDate": "2027-01-07T08:29:50.455Z",
+      "volunteerCapacity": 25,
+      "organiserId": "system_seed",
+      "organiserName": "Greenwood Eco-Scholars Club",
+      "organisationId": "org_greenwood_school",
+      "requiredMaterials": [
+        "Watering Cans",
+        "Organic Mulch",
+        "Field Log Sheet"
+      ],
+      "objectives": "Verify sapling survival rates and complete quarterly watering.",
+      "status": "active",
+      "registeredUserIds": [],
+      "checkedInUserIds": [],
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    }
+  ],
+  "ecoActions": [],
+  "ecoGoals": [],
+  "ecoChallenges": [
+    {
+      "id": "chl_weekly_segregation",
+      "title": "Weekly Clean Dry-Stream Challenge",
+      "cadence": "weekly",
+      "description": "Log at least one verified clean dry-waste or e-waste segregation action with photo evidence.",
+      "rewardPoints": 50,
+      "startsAt": "2026-12-29",
+      "endsAt": "2027-01-05",
+      "participantIds": []
+    },
+    {
+      "id": "chl_monthly_steward",
+      "title": "Monthly Community Repair & Tree Care Sprint",
+      "cadence": "monthly",
+      "description": "Participate in a repair workshop, volunteer shift, or sapling survival check this month.",
+      "rewardPoints": 120,
+      "startsAt": "2026-12-29",
+      "endsAt": "2027-01-28",
+      "participantIds": []
+    }
+  ],
+  "volunteerRecords": [],
+  "pickupRequests": [],
+  "smartBins": [
+    {
+      "id": "bin_01",
+      "location": "Central Civic Plaza — North Gate",
+      "city": "Bengaluru",
+      "category": "E-Waste",
+      "reportedCapacityPct": null,
+      "collectionStatus": "offline_unreported",
+      "maintenanceStatus": "operational",
+      "sourceType": "iot_unconnected",
+      "lastUpdatedBy": "System (No IoT Sensor Paired)",
+      "lastUpdatedAt": "2026-12-29T05:29:50.455Z"
+    },
+    {
+      "id": "bin_02",
+      "location": "Community Learning Centre — Courtyard",
+      "city": "Mumbai",
+      "category": "Dry Waste",
+      "reportedCapacityPct": null,
+      "collectionStatus": "offline_unreported",
+      "maintenanceStatus": "operational",
+      "sourceType": "iot_unconnected",
+      "lastUpdatedBy": "System (Manual Update Required)",
+      "lastUpdatedAt": "2026-12-29T05:29:50.455Z"
+    }
+  ],
+  "marketplaceListings": [],
+  "communityPosts": [],
+  "environmentalReports": [],
+  "treeRegistry": [],
+  "waterRecords": [],
+  "biodiversityRecords": [
+    {
+      "id": "bio_neem",
+      "commonName": "Indian Neem (Azadirachta indica)",
+      "scientificName": "Azadirachta indica",
+      "kingdom": "flora",
+      "region": "Pan-India Urban & Semi-Arid Zones",
+      "description": "Drought-resilient native shade tree supporting urban cooling and local pollinators.",
+      "sensitiveLocationMasked": false,
+      "reviewStatus": "approved",
+      "submittedBy": "Curated Knowledge Base",
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    },
+    {
+      "id": "bio_sunbird",
+      "commonName": "Purple Sunbird",
+      "scientificName": "Cinnyris asiaticus",
+      "kingdom": "bird",
+      "region": "South Asia Gardens & Woodlands",
+      "description": "Important urban nectar pollinator thriving in native flowering shrub corridors.",
+      "sensitiveLocationMasked": false,
+      "reviewStatus": "approved",
+      "submittedBy": "Curated Knowledge Base",
+      "createdAt": "2026-12-29T05:29:50.455Z"
+    }
+  ],
+  "notifications": [],
+  "supportTickets": [],
+  "auditLogs": [
+    {
+      "id": "audit_init",
+      "actorEmail": "system",
+      "actorRole": "system",
+      "category": "admin",
+      "event": "Green Connect operational store initialized. Zero fabricated metrics active.",
+      "severity": "info",
+      "timestamp": "2026-12-29T05:29:50.455Z"
+    }
+  ],
+  "securityEvents": [
+    {
+      "id": "sec_f2b4ff90",
+      "eventType": "role_violation",
+      "actor": "anonymous",
+      "detail": "Unauthorized admin endpoint access attempt: GET /api/admin/overview",
+      "severity": "high",
+      "timestamp": "2026-12-29T05:40:31.476Z"
+    }
+  ],
+  "environmentalEvents": [
+    {
+      "id": "evt_world_water",
+      "title": "World Water Day",
+      "eventDate": "2027-03-22",
+      "eventType": "global_observance",
+      "description": "Annual UN observance highlighting freshwater conservation and rainwater harvesting.",
+      "isGlobalObservance": true,
+      "registeredUserIds": []
+    },
+    {
+      "id": "evt_forests",
+      "title": "International Day of Forests",
+      "eventDate": "2027-03-21",
+      "eventType": "global_observance",
+      "description": "Celebrate native urban forestry, biodiversity corridors, and tree survival stewardship.",
+      "isGlobalObservance": true,
+      "registeredUserIds": []
+    },
+    {
+      "id": "evt_earth_day",
+      "title": "Earth Day",
+      "eventDate": "2027-04-22",
+      "eventType": "global_observance",
+      "description": "Global day of community climate action, waste audits, and repair workshops.",
+      "isGlobalObservance": true,
+      "registeredUserIds": []
+    },
+    {
+      "id": "evt_world_env",
+      "title": "World Environment Day",
+      "eventDate": "2027-06-05",
+      "eventType": "global_observance",
+      "description": "Flagship global environmental action day led by UNEP.",
+      "isGlobalObservance": true,
+      "registeredUserIds": []
+    },
+    {
+      "id": "evt_world_cleanup",
+      "title": "World Cleanup Day",
+      "eventDate": "2027-09-18",
+      "eventType": "global_observance",
+      "description": "Coordinated local civic cleanups and waste mapping drives worldwide.",
+      "isGlobalObservance": true,
+      "registeredUserIds": []
+    }
+  ],
+  "importHistory": [],
+  "apiMonitoringLogs": [
+    {
+      "id": "api_90cc4eaf",
+      "endpoint": "/api/public/overview",
+      "method": "GET",
+      "statusCode": 200,
+      "latencyMs": 1,
+      "timestamp": "2026-12-29T05:40:31.296Z"
+    },
+    {
+      "id": "api_ca1e362b",
+      "endpoint": "/api/health",
+      "method": "GET",
+      "statusCode": 200,
+      "latencyMs": 7,
+      "timestamp": "2026-12-29T05:40:31.275Z"
+    }
+  ],
+  "featureFlags": {
+    "aiAssistant": true,
+    "smartWasteIdentifier": true,
+    "communityHub": true,
+    "marketplaceEnquiries": true,
+    "publicEcoPassport": true,
+    "iotBinIngestion": false
+  }
+}

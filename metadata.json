@@ -1,0 +1,6 @@
+{
+  "name": "Green Connect",
+  "description": "Futuristic AI-powered Environmental Intelligence and Community Operating System connecting individuals, schools, organisations, volunteers, and verified recyclers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
